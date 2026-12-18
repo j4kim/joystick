@@ -21,8 +21,12 @@ revenir au menu.
 ## Joystick
 
 `Joystick.js` lit les entrées du joystick USB et les transforme en événements
-clavier pour Dom At Home : gauche, haut, droite, bas, A, B, tab, X, Y, enter,
-M, R et L.
+clavier pour Dom At Home :
+- joystick: haut, droite, bas, gauche
+- boutons frontaux: A, B
+- boutons face: tab, X, Y, enter
+- boutons latéraux: L, R
+- monnayeur: M
 
 ### Mode debug
 
