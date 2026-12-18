@@ -7,6 +7,10 @@ const options = [
             port: 3000,
         },
     },
+    {
+        handler: "JoystickDebugHandler",
+        title: "Joystick (debug)",
+    },
 
     {
         handler: "SubMenuHandler",

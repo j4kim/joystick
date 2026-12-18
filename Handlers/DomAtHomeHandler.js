@@ -1,4 +1,4 @@
-const Joystick = require("../joystick");
+const Joystick = require("../Joystick");
 const VolumeHandler = require("./VolumeHandler");
 const { exec } = require("child_process");
 

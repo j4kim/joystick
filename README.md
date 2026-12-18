@@ -15,19 +15,12 @@ Modes:
 
 ## Joystick
 
-## Interpréter les données du joytick, des boutons et du monnayeur
+`Joystick.js` lit les entrées du joystick USB et les transforme en événements
+clavier pour Dom At Home : gauche, haut, droite, bas, A, B, tab, X, Y, enter,
+M, R et L.
 
-Lancer le script `joystick.js`:
-```
-node joystick.js
-```
+### Mode debug
 
-Il transforme les entrées du joystick en événements clavier: gauche, haut, droite, bas, A, B, tab, X, Y, enter, M.
-
-### Mode log
-
-Pour afficher les changements d'état du joystick.
-
-```
-node joystick.js log
-```
+Lancez l'application avec `node main.js`, puis choisissez « Joystick (debug) »
+dans le menu. Les états bruts et leur correspondance clavier s'affichent dans
+le terminal. Maintenez le bouton de l'encodeur pour revenir au menu.

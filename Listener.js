@@ -6,6 +6,7 @@ class Listener {
         DomAtHomeHandler: require("./Handlers/DomAtHomeHandler"),
         VolumeHandler: require("./Handlers/VolumeHandler"),
         RetroArchHandler: require("./Handlers/RetroArchHandler"),
+        JoystickDebugHandler: require("./Handlers/JoystickDebugHandler"),
     };
 
     constructor() {
