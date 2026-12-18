@@ -10,6 +10,10 @@ int _SW = 1;
 unsigned long pressed_at = 0;
 unsigned long released_at = 0;
 
+// Debounce variables
+unsigned long lastCLKChange = 0;
+const unsigned long debounceDelay = 5; // 5 ms debounce delay
+
 void setup() {
   pinMode(pinCLK, INPUT);
   pinMode(pinDT, INPUT);
@@ -23,12 +27,17 @@ void loop() {
   int DT = digitalRead(pinDT);
   int SW = digitalRead(pinSW);
 
-  if (CLK != _CLK && CLK == LOW) {
-    Serial.println(DT != CLK ? "up" : "down");
-  }
-  
   unsigned long t = millis();
 
+  // Debounce for rotary encoder
+  if (CLK != _CLK && t - lastCLKChange > debounceDelay) {
+    lastCLKChange = t; // Update last change time
+    if (CLK == LOW) {
+      Serial.println(DT != CLK ? "up" : "down");
+    }
+  }
+
+  // Button handling
   if (_SW != SW) {
     if (SW == LOW) {
       Serial.println("press");
