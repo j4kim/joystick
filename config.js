@@ -333,7 +333,17 @@ const options = [
         args: [
             { handler: "ConsoleHandler", title: "Console" },
             { handler: "VolumeHandler", title: "Volume" },
-            { handler: "JoystickDebugHandler", title: "Joystick (debug)" },
+            {
+                handler: "JoystickHandler",
+                title: "Joystick",
+            },
+            {
+                handler: "JoystickHandler",
+                title: "Joystick (debug)",
+                args: {
+                    debug: true,
+                },
+            },
         ],
     },
 ];

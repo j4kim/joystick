@@ -1,10 +1,10 @@
 const Handler = require("./Handler");
 const Joystick = require("../Joystick");
 
-class JoystickDebugHandler extends Handler {
-    constructor() {
+class JoystickHandler extends Handler {
+    constructor(debug = false) {
         super();
-        this.joystick = new Joystick(true);
+        this.joystick = new Joystick(debug);
     }
 
     switch() {
@@ -13,4 +13,4 @@ class JoystickDebugHandler extends Handler {
     }
 }
 
-module.exports = JoystickDebugHandler;
+module.exports = JoystickHandler;
