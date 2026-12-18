@@ -8,11 +8,6 @@ const options = [
         },
     },
     {
-        handler: "JoystickDebugHandler",
-        title: "Joystick (debug)",
-    },
-
-    {
         handler: "SubMenuHandler",
         title: "PS1",
         args: [
@@ -224,7 +219,6 @@ const options = [
         ],
     },
 
-
     {
         handler: "SubMenuHandler",
         title: "Game Boy Advance",
@@ -339,12 +333,14 @@ const options = [
         args: [
             { handler: "ConsoleHandler", title: "Console" },
             { handler: "VolumeHandler", title: "Volume" },
+            { handler: "JoystickDebugHandler", title: "Joystick (debug)" },
         ],
     },
 ];
 
 const retroarch = {
-    coresPath: process.env.HOME + "/Library/Application Support/RetroArch/cores",
+    coresPath:
+        process.env.HOME + "/Library/Application Support/RetroArch/cores",
     romsPath: "/Volumes/J4",
 };
 
