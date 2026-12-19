@@ -1,3 +1,5 @@
+const config = require("./config");
+
 class Listener {
     static HANDLERS = {
         MenuHandler: require("./Handlers/MenuHandler"),
@@ -10,7 +12,9 @@ class Listener {
     };
 
     constructor() {
-        this.handler = new Listener.HANDLERS.MenuHandler();
+        this.handler = new Listener.HANDLERS.DomAtHomeHandler(
+            config.options.find(o => o.handler === "DomAtHomeHandler")?.args
+        );
     }
 
     onData(event) {
